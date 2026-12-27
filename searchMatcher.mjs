@@ -54,7 +54,7 @@ const SEARCH_MATCHERS = [
   (url) => url.hostname === "search.yahoo.com" && url.pathname === "/search" && hasParam(url, "p"),
   (url) => url.hostname === "search.brave.com" && url.pathname === "/search" && hasParam(url, "q"),
   (url) => endsWithAny(url.hostname, ["ecosia.org"]) && url.pathname === "/search" && hasParam(url, "q"),
-  (url) => endsWithAny(url.hostname, ["startpage.com"]) && url.pathname.endsWith("/search") && hasParam(url, "query"),
+  (url) => endsWithAny(url.hostname, ["startpage.com"]) && (url.pathname === "/search" || url.pathname === "/sp/search") && hasParam(url, "query"),
   (url) => url.hostname === "kagi.com" && url.pathname === "/search" && hasParam(url, "q"),
   (url) => endsWithAny(url.hostname, ["yandex.com", "yandex.ru", "yandex.com.tr", "ya.ru"]) && (url.pathname === "/search" || url.pathname === "/search/") && hasParam(url, "text"),
   (url) => endsWithAny(url.hostname, ["perplexity.ai"]) && (url.pathname.startsWith("/search/") || (url.pathname === "/search" && hasParam(url, "q"))),
