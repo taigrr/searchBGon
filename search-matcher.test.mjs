@@ -41,6 +41,13 @@ const positives = [
 
 const negatives = [
   "https://www.google.com/",
+  "https://search.aol.com/account/search?q=keep",
+  "https://search.aol.com/help/search?q=keep",
+  "https://search.aol.com/research?q=keep",
+  "https://search.aol.com/search",
+  "https://search.aol.com/search?q=",
+  "https://search.aol.com.evil.com/search?q=keep",
+  "https://aol.com/search?q=keep",
   "https://yandex.ru/searching?text=keep",
   "https://yandex.com/search-history?text=keep",
   "https://ya.ru/search/settings?text=keep",

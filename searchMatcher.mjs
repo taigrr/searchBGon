@@ -60,7 +60,7 @@ const SEARCH_MATCHERS = [
   (url) => endsWithAny(url.hostname, ["perplexity.ai"]) && (url.pathname.startsWith("/search/") || (url.pathname === "/search" && hasParam(url, "q"))),
   (url) => url.hostname === "you.com" && url.pathname === "/search" && hasParam(url, "q"),
   (url) => endsWithAny(url.hostname, ["swisscows.com"]) && url.pathname === "/web" && hasParam(url, "query"),
-  (url) => url.hostname === "search.aol.com" && url.pathname.endsWith("/search") && hasParam(url, "q"),
+  (url) => url.hostname === "search.aol.com" && url.pathname === "/search" && hasParam(url, "q"),
   (url) => endsWithAny(url.hostname, ["baidu.com"]) && url.pathname === "/s" && hasParam(url, "wd"),
   (url) => endsWithAny(url.hostname, ["qwant.com"]) && url.pathname === "/" && hasParam(url, "q"),
   (url) => endsWithAny(url.hostname, ["mojeek.com"]) && url.pathname === "/search" && hasParam(url, "q"),
