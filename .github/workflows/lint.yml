@@ -19,6 +19,9 @@ jobs:
         run: |
           node --check background.mjs
           node --check searchMatcher.mjs
+          node --check background.test.mjs
 
       - name: Run matcher regression tests
-        run: node search-matcher.test.mjs
+        run: |
+          node search-matcher.test.mjs
+          node background.test.mjs
